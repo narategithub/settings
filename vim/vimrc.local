@@ -8,6 +8,10 @@ endif
 set encoding=utf-8
 set fileencoding=utf-8
 colorscheme default
+" The 'light' background version of the default colorscheme looks good on dark
+" background. In fact, the 'dark' background version doesn't look so good on
+" the dark background.
+set background=light
 
 " explicitly source defaults.vim first. Otherwise, if there is no ~/.vimrc,
 " defaults.vim get sourced after global vimrc file.
